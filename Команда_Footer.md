@@ -1,4 +1,5 @@
-[#Команда](https://docs.google.com/spreadsheets/d/12tQoL2Kddq3lnK9nltd-mQil0_Pf7lLm5uksyRIW0Q0/edit#gid=1450262909)
+[Команда](https://docs.google.com/spreadsheets/d/12tQoL2Kddq3lnK9nltd-mQil0_Pf7lLm5uksyRIW0Q0/edit#gid=1450262909)
+# Команда
 
 Бурнасова Анастасия
 Погребнов Константин
@@ -24,8 +25,11 @@
 Рудова Алёна
 Макивоз Кирилл
 
-#Рекомендуемый стек:
+# Рекомендуемый стек:
 backend - Django, DRF
 frontend - React,
 UX/UI - Figma,
 QA - Postman, Swagger, DevTools. 
+
+# Цель проекта: 
+создание web-приложения для управления споров и конфликтов
